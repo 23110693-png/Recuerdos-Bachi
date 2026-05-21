@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Recuerdos de la Prepa</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#0f0f0f;
+  color:#f1f1f1;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+/* ===== HEADER ===== */
+
+header{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.75),
+  rgba(0,0,0,0.85)),
+  url('IMG_0416.jpg');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+header h1{
+  font-size:4.5rem;
+  color:#ffffff;
+  margin-bottom:20px;
+  letter-spacing:3px;
+  text-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+header p{
+  font-size:1.3rem;
+  max-width:750px;
+  color:#cfcfcf;
+}
+
+/* ===== SECCIONES ===== */
+
+section{
+  padding:90px 10%;
+}
+
+.titulo{
+  font-size:2.8rem;
+  text-align:center;
+  margin-bottom:45px;
+  color:#ffffff;
+  letter-spacing:2px;
+  position:relative;
+}
+
+.titulo::after{
+  content:'';
+  width:90px;
+  height:3px;
+  background:#666;
+  display:block;
+  margin:15px auto;
+  border-radius:10px;
+}
+
+/* ===== CARDS ===== */
+
+.card{
+  background:linear-gradient(145deg,#1a1a1a,#232323);
+  border:1px solid #333;
+  border-radius:25px;
+  padding:35px;
+  margin-bottom:30px;
+  transition:0.4s;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  border-color:#555;
+}
+
+.card p{
+  color:#d7d7d7;
+  font-size:1.1rem;
+}
+
+/* ===== LISTAS ===== */
+
+ul{
+  list-style:none;
+}
+
+ul li{
+  padding:15px;
+  margin:12px 0;
+  border-radius:15px;
+  background:#181818;
+  border:1px solid #2d2d2d;
+  transition:0.3s;
+}
+
+ul li:hover{
+  background:#222;
+  transform:translateX(8px);
+}
+
+/* ===== FRASES ===== */
+
+blockquote{
+  background:#181818;
+  border-left:4px solid #777;
+  padding:20px;
+  margin:20px 0;
+  border-radius:15px;
+  color:#e4e4e4;
+  font-style:italic;
+  transition:0.3s;
+}
+
+blockquote:hover{
+  background:#222;
+}
+
+/* ===== GALERÍA ===== */
+
+.galeria{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.foto{
+  position:relative;
+  height:320px;
+  overflow:hidden;
+  border-radius:20px;
+  background:#222;
+  border:1px solid #333;
+  transition:0.4s;
+  box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+.foto img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:0.5s;
+  filter:brightness(0.75);
+}
+
+.foto:hover img{
+  transform:scale(1.08);
+  filter:brightness(1);
+}
+
+.overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:20px;
+  background:linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+}
+
+.overlay p{
+  color:white;
+  font-size:1.1rem;
+  letter-spacing:1px;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+  background:#080808;
+  text-align:center;
+  padding:60px 20px;
+  border-top:1px solid #222;
+}
+
+footer h2{
+  font-size:2rem;
+  color:#fff;
+  margin-bottom:15px;
+}
+
+.frase-final{
+  font-size:1.3rem;
+  color:#9e9e9e;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+  header h1{
+    font-size:3rem;
+  }
+
+  .titulo{
+    font-size:2.2rem;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎓 Recuerdos de la Prepa</h1>
+
+  <p>
+    “No sabíamos que eran los mejores días de nuestra vida.”
+  </p>
+</header>
+
+<!-- HISTORIA -->
+
+<section>
+
+  <h2 class="titulo">📸 Nuestra Historia</h2>
+
+  <div class="card">
+
+    <p>
+      Entre tareas de último minuto, risas en los pasillos,
+      exposiciones improvisadas y amistades inolvidables,
+      vivimos momentos que quedaron marcados para siempre.
+    </p>
+
+    <br>
+
+    <p>
+      Cada salón guardó secretos. Cada recreo tuvo una historia.
+      Y cada fotografía captura una etapa que jamás volverá,
+      pero que nunca olvidaremos.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FRASES -->
+
+<section>
+
+  <h2 class="titulo">💬 Frases que Nunca Olvidaremos</h2>
+
+  <div class="card">
+
+    <blockquote>“Se te va el camion” --CHE</blockquote>
+
+    <blockquote>“Que en paz descanse"</blockquote>
+
+    <blockquote>“pasar es pasar”</blockquote>
+
+    <blockquote>“”</blockquote>
+
+  </div>
+
+</section>
+
+<!-- GALERÍA -->
+
+<section>
+
+  <h2 class="titulo">🌙 Recuerdos Capacitacion</h2>
+
+  <div class="galeria">
+
+    <div class="foto">
+      <img src="IMG_6633.jpg" alt="">
+      <div class="overlay">
+        <p>Amistades</p>
+      </div>
+    </div>
+
+    <div class="foto">
+      <img src="IMG_0793.jpg" alt="">
+      <div class="overlay">
+        <p>Momentos eternos</p>
+      </div>
+    </div>
+
+    <div class="foto">
+      <img src="IMG_1139.jpg" alt="">
+      <div class="overlay">
+        <p>Amistades reales</p>
+      </div>
+    </div>
+
+    <div class="foto">
+      <img src="IMG_1851.jpg" alt="">
+      <div class="overlay">
+        <p>Generación 2026</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DESPEDIDA -->
+
+<section>
+
+  <h2 class="titulo">❤️ Gracias por Todo</h2>
+
+  <div class="card">
+
+    <p>
+      Gracias por las risas, las locuras, las amistades
+      y los recuerdos que hicieron única esta etapa.
+    </p>
+
+    <br>
+
+    <p>
+      Aunque cada quien tome caminos diferentes,
+      siempre habrá una parte de nosotros en aquellos
+      días de preparatoria.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h2>✨ Generación 2026 ✨</h2>
+
+  <p class="frase-final">
+    “Fuimos estudiantes… y terminamos siendo recuerdos inolvidables.”
+  </p>
+
+</footer>
+
+</body>
+</html>
